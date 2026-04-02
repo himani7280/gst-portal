@@ -1,0 +1,12 @@
+
+    .dropdown:hover .dropdown-menu {
+        display: block
+    }
+
+    .navbar-dark .navbar-nav .nav-link.active,
+    .navbar-dark .navbar-nav .show>.nav-link {
+        color: #06a3da;
+    }
+
+
+    
